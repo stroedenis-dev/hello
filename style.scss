@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+$font-family: Oswald, sans-serif;
+$image-width: 400px;
+$image-height: 400px;
+.card-container
+{
+    font-family: $font-family;
+
+    .card{
+
+        img{
+            width: $image-width;
+            height: $image-height;
+        }
+        
+        h3{
+            color: rgb(6, 184, 6)
+        }
+    }
+}
