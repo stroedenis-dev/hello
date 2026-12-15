@@ -12,6 +12,10 @@
   color: rgb(6, 184, 6);
 }
 
-
+header{ 
+  text-align: center;
+  background-color: aquamarine;
+  padding: 6px;
+}
 
 /*# sourceMappingURL=styles.css.map */
