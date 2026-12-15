@@ -68,6 +68,56 @@
                 <button>Learn More</button>
             </div>
         </div>
+
+        <section>
+            <form id="feedback">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="personal-info">Full Name (required):</label>
+                    <input id="personal-info" name="personal-info" type="text" placeholder="e.g., John Doe" required autocomplete="off">
+
+                    <label for="email-feedback">Email</label>
+                    <input type="email" id="email-feedback" name="email-feedback" autocomplete="off" placeholder="example@email.com" required min="3">
+
+                    <label for="package-feedback">Package</label>
+                    <select id="package-feedback" name="package-feedback">
+                        <option id="select-package" value="select-package" selected disabled>Select Package</option>
+                        <option id="italy" value="italy">Italy</option>
+                        <option id="france" value="france">France</option>
+                        <option id="Japan" value="japan">Japan</option>
+                    </select>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Why did you choose us?</legend>
+                    <input type="checkbox" id="ads" value="ads" name="choice">
+                    <label for="ads">Social Media</label>
+                    
+                    <input 
+                        type="checkbox" 
+                        id="recommendation" 
+                        value="recommendation" 
+                        name="choice"
+                    >
+                    <label for="recommendation">Personal Recommendation</label>
+
+                    <input type="checkbox" id="price" value="price" name="choice">
+                    <label for="price">Prices</label>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Ratings</legend>
+                    <label for="overall-rating">Overall Rating</label>
+                    <select id="overall-rating" name="overall-rating">
+                        <option id="poor" value="poor">Poor</option>
+                        <option id="good" value="good">Good</option>
+                        <option id="very-good" value="very-good">Very Good</option>
+                        <option id="satisfactory" value="satisfactory">Satisfactory</option>
+                        <option id="excellent" value="excellent" selected>Excellent</option>
+                    </select>
+                </fieldset>
+            </form>
+        </section>
     </main>
     
     <footer>
